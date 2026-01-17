@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Last Call Dispatch Operator</title>
+  <!--
+    Last Call Dispatch Operator
+    A realistic emergency call dispatcher simulator built entirely with
+    HTML, CSS and JavaScript modules. This page bootstraps the
+    application by loading the compiled CSS and the main JavaScript
+    module. The app is designed to run offline after the first load.
+  -->
+  <link rel="stylesheet" href="./styles.css?v=1" />
+</head>
+<body>
+  <!-- The application root. Components will attach here. -->
+  <div id="app" class="app"></div>
+  
+  <!-- Optional noscript fallback -->
+  <noscript>Este aplicativo requer JavaScript para funcionar.</noscript>
+
+  <!-- Main application script, loaded as an ES module -->
+  <!-- Global error handler to surface module loading errors -->
+  <script>
+    window.addEventListener('error', function (e) {
+      const app = document.getElementById('app');
+      if (app) {
+        app.innerHTML = '<pre style="color: var(--color-error); white-space: pre-wrap;">Erro: ' + (e.message || e.error) + '</pre>';
+      }
+    });
+    window.addEventListener('unhandledrejection', function (e) {
+      const app = document.getElementById('app');
+      if (app) {
+        app.innerHTML = '<pre style="color: var(--color-error); white-space: pre-wrap;">Promise rejeitada: ' + (e.reason && e.reason.message || e.reason) + '</pre>';
+      }
+    });
+  </script>
+  <script type="module" src="./js/app.js?v=1"></script>
+</body>
+</html>
