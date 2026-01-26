@@ -1,0 +1,92 @@
+[
+  {
+    "id": "POL_SEASON1_1",
+    "title": "Season 1 Case 1",
+    "level": "police",
+    "crime": "Assault",
+    "description": "A carefully constructed case 1 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  },
+  {
+    "id": "POL_SEASON1_2",
+    "title": "Season 1 Case 2",
+    "level": "police",
+    "crime": "Homicide",
+    "description": "A carefully constructed case 2 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  },
+  {
+    "id": "POL_SEASON1_3",
+    "title": "Season 1 Case 3",
+    "level": "police",
+    "crime": "Assault",
+    "description": "A carefully constructed case 3 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  },
+  {
+    "id": "POL_SEASON1_4",
+    "title": "Season 1 Case 4",
+    "level": "police",
+    "crime": "Homicide",
+    "description": "A carefully constructed case 4 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  },
+  {
+    "id": "POL_SEASON1_5",
+    "title": "Season 1 Case 5",
+    "level": "police",
+    "crime": "Assault",
+    "description": "A carefully constructed case 5 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  },
+  {
+    "id": "POL_SEASON1_6",
+    "title": "Season 1 Case 6",
+    "level": "police",
+    "crime": "Homicide",
+    "description": "A carefully constructed case 6 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  },
+  {
+    "id": "POL_SEASON1_7",
+    "title": "Season 1 Case 7",
+    "level": "police",
+    "crime": "Assault",
+    "description": "A carefully constructed case 7 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  },
+  {
+    "id": "POL_SEASON1_8",
+    "title": "Season 1 Case 8",
+    "level": "police",
+    "crime": "Homicide",
+    "description": "A carefully constructed case 8 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  },
+  {
+    "id": "POL_SEASON1_9",
+    "title": "Season 1 Case 9",
+    "level": "police",
+    "crime": "Assault",
+    "description": "A carefully constructed case 9 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  },
+  {
+    "id": "POL_SEASON1_10",
+    "title": "Season 1 Case 10",
+    "level": "police",
+    "crime": "Homicide",
+    "description": "A carefully constructed case 10 with realistic investigative flow.",
+    "twist": "False alibi revealed through document analysis",
+    "quality": "polished"
+  }
+]
